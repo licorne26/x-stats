@@ -11,9 +11,9 @@ Type a handle. No login, no API key, no database.
 ![TypeScript](https://img.shields.io/badge/TypeScript-no%20framework-2a2a2a)
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare-Workers-2a2a2a)
 
-<a href="https://xstats.licorne.uk"><img src="docs/dashboard.png" alt="X Stats dashboard for a fictional account, with average views, best time to post, mutual rate and top circle" width="880"></a>
+<a href="https://xstats.licorne.uk/la_licorne9"><img src="docs/dashboard.png" alt="X Stats dashboard for @la_licorne9, with average views, best time to post, mutual rate and top circle" width="880"></a>
 
-<sub>Screenshots use a fictional account.</sub>
+<sub>Real numbers from <a href="https://x.com/la_licorne9">@la_licorne9</a>. Everyone else is shown with a placeholder name and avatar.</sub>
 
 </div>
 
