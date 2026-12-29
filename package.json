@@ -1,0 +1,39 @@
+{
+  "name": "x-stats",
+  "version": "1.0.0",
+  "description": "Free X (Twitter) account dashboard: interaction orbit, mutual rate, best time to post, follower sample.",
+  "homepage": "https://xstats.licorne.uk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/licorne26/x-stats.git"
+  },
+  "bugs": "https://github.com/licorne26/x-stats/issues",
+  "keywords": [
+    "twitter",
+    "x",
+    "analytics",
+    "dashboard",
+    "cloudflare-workers",
+    "typescript",
+    "vite"
+  ],
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && tsc --noEmit -p worker && vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.70.1",
+    "@cloudflare/workers-types": "^5.20261120.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8",
+    "wrangler": "^4.166.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

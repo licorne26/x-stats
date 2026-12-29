@@ -1,0 +1,26 @@
+# X Stats
+
+> Free X (Twitter) account dashboard at __ORIGIN__. Type any public handle to see the
+> account's interaction circle, mutual-interaction rate, best posting hours, average views by
+> weekday, a recent-posts calendar, top posts and a follower sample. The circle can be exported
+> as a PNG or an MP4 clip. No login, no X authorization, no database.
+> Open source (MIT).
+
+## What it shows
+- Interaction circle: who replied to the account, who it replied to, who reposted it.
+- Mutual rate: splits people into mutual, one-way from the account
+  and one-way towards the account.
+- Best time to post: engagement per original post by local hour; best 3-hour window.
+- Average views by weekday, a calendar of recent original posts, and the top recent posts.
+- Follower check: sample of a few hundred followers — new accounts (<90 days),
+  default avatars, accounts with "follow back" in the bio, verified share, follower-size buckets.
+- Share images: three looks (circle, dashboard card, receipt), 12–100 people, PNG or MP4.
+
+## How it works
+- Uses public X data through the fxtwitter API: recent posts, replies, reposts and a follower sample.
+  Coverage is recent only; protected accounts show no posts.
+- Scoring: reply = 3, repost = 1.2; two-way interaction ×1.25. Top 20% form the inner ring.
+
+## Links
+- App: __ORIGIN__/
+- Source code: https://github.com/licorne26/x-stats
